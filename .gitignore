@@ -1,0 +1,76 @@
+# =========================
+# BACKEND (Python / FastAPI)
+# =========================
+
+# Entorno virtual
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribución / builds
+build/
+dist/
+*.egg-info/
+
+# Archivos de entorno
+.env
+.env.*
+
+# Base de datos local
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# =========================
+# FRONTEND (React / Vite)
+# =========================
+
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs npm / yarn
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =========================
+# Editor / Sistema
+# =========================
+
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Docker
+# =========================
+
+.dockerignore
+
+# =========================
+# Testing
+# =========================
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+# =========================
+# Misc
+# =========================
+
+*.swp
+*.swo
